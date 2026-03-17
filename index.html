@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>New Jerusalem Engineering</title>
+
+<style>
+
+:root{
+--primary:#1F3F55;
+--secondary:#3C6E8F;
+--light:#F4F6F8;
+--dark:#0f2533;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--light);
+}
+
+/* NAVBAR */
+
+nav{
+background:var(--primary);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo{
+width:50px;
+}
+
+.logo-text{
+font-size:20px;
+font-weight:600;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+nav ul li a:hover{
+color:#c7d9e6;
+}
+
+/* HERO */
+
+.hero{
+height:80vh;
+
+background:
+linear-gradient(rgba(31,63,85,0.7),rgba(31,63,85,0.7)),
+url("https://images.unsplash.com/photo-1503387762-592deb58ef4e")
+center/cover;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+animation:fadeDown 1.2s;
+}
+
+.hero p{
+margin-top:10px;
+font-size:20px;
+}
+
+.hero button{
+margin-top:20px;
+padding:14px 30px;
+border:none;
+background:var(--secondary);
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+transition:.3s;
+}
+
+.hero button:hover{
+transform:scale(1.07);
+}
+
+/* SECTIONS */
+
+section{
+padding:60px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:34px;
+color:var(--primary);
+margin-bottom:40px;
+}
+
+/* SERVICES GRID */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.service-card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:.4s;
+animation:fadeUp 1s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-card img{
+width:100%;
+height:240px;
+object-fit:cover;
+}
+
+.service-card h3{
+padding:15px;
+color:var(--secondary);
+}
+
+.service-card p{
+padding:0 15px 20px;
+color:#555;
+}
+
+/* PROJECT BUTTON */
+
+.projects-btn{
+text-align:center;
+margin-top:40px;
+}
+
+.projects-btn a{
+background:var(--primary);
+color:white;
+padding:14px 30px;
+text-decoration:none;
+border-radius:6px;
+font-weight:600;
+transition:.3s;
+}
+
+.projects-btn a:hover{
+background:#132c3c;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--dark);
+color:white;
+padding:50px 8%;
+text-align:center;
+}
+
+.footer-logo{
+width:110px;
+margin-bottom:10px;
+}
+
+footer p{
+margin:6px 0;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeDown{
+
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.logo-text{
+display:none;
+}
+
+nav{
+padding:15px 25px;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo-area">
+
+<img src="logo.jpeg" class="logo">
+
+<span class="logo-text">New Jerusalem Engineering</span>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="projects.html">Projects</a></li>
+
+<li><a href="#footer">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1>Engineering Strong Foundations</h1>
+
+<p>Homes • Roads • Water Infrastructure</p>
+
+<button onclick="location.href='projects.html'">
+
+View Our Projects
+
+</button>
+
+</div>
+
+</section>
+
+<!-- OUR EXPERTISE -->
+
+<section>
+
+<h2 class="section-title">Our Expertise</h2>
+
+<div class="services">
+
+<!-- HOME RENOVATIONS -->
+
+<div class="service-card">
+
+<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d">
+
+<h3>Home Renovations</h3>
+
+<p>Professional renovation and upgrading of modern residential homes similar to Zimbabwe's contemporary housing styles.</p>
+
+</div>
+
+<!-- SITTING ROOM FINISHING -->
+
+<div class="service-card">
+
+<img src="sitting.jpeg">
+
+<h3>Sitting Room Finishing</h3>
+
+<p>High quality interior finishing including ceilings, tiling, painting and modern sitting room designs.</p>
+
+</div>
+
+<!-- ROAD CONSTRUCTION -->
+
+<div class="service-card">
+
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd">
+
+<h3>Road Construction</h3>
+
+<p>Road construction services using modern machinery and professional engineering practices.</p>
+
+</div>
+
+<!-- WATER PIPING -->
+
+<div class="service-card">
+
+<img src="septic.jpeg">
+
+<h3>Heavy Water Piping</h3>
+
+<p>Installation of water pipelines, drainage systems and sewer infrastructure for residential and industrial projects.</p>
+
+</div>
+
+</div>
+
+<div class="projects-btn">
+
+<a href="projects.html">Explore All Projects</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER / CONTACT -->
+
+<footer id="footer">
+
+<img src="logo.jpeg" class="footer-logo">
+
+<h3>New Jerusalem Engineering Pvt Limited</h3>
+
+<p>Building Homes, Roads & Infrastructure</p>
+
+<p>📞 Phone: +263 77 000 0000</p>
+
+<p>📧 Email: info@newjerusalemengineering.com</p>
+
+<p>📍 Harare, Zimbabwe</p>
+
+<p><strong>Established 2025</strong></p>
+
+<p>© 2025 New Jerusalem Engineering Pvt Limited. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+
+</html>
